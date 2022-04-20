@@ -12,3 +12,7 @@ Here are some things we are working on/have on the roadmap
 - more transformations and experiments to build better models
 - geo matching
 - unsupervised models 
+
+For committers, we want to improve the experience and are working on 
+- unit and integration testing 
+- documenting main packages and classes
