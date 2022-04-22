@@ -1,5 +1,7 @@
 The first-ever Zingg Community meetup with more than 10 participants from USA, France, UK and India. It was an interesting introductory community meetup with people excited about using and building with Zingg. 
 
+The group applauded the first external code contributor - Edmondo Porcu. 
+
 The community shared their experience of discovering and using Zingg and provided invaluable feedback to improve Zingg. 
 
 Questions asked:
